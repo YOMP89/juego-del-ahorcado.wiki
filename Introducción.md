@@ -1,0 +1,3 @@
+El Juego del Ahorcado Interactivo es una aplicación web desarrollada en HTML, CSS, y JavaScript que permite a los usuarios jugar al clásico juego del ahorcado. Los usuarios pueden adivinar palabras letra por letra hasta completar la palabra o quedarse sin vidas.
+
+Este proyecto es ideal para desarrolladores que desean practicar manipulación del DOM, interactividad básica y lógica de juego en JavaScript.
